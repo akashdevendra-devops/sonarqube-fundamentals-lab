@@ -1,0 +1,122 @@
+{
+    "total": 2,
+    "p": 1,
+    "ps": 50,
+    "paging": {
+        "pageIndex": 1,
+        "pageSize": 50,
+        "total": 2
+    },
+    "effortTotal": 45,
+    "issues": [
+        {
+            "key": "f2035321-648d-4f7e-9423-55737baac35b",
+            "rule": "javascript:S3923",
+            "severity": "MAJOR",
+            "component": "sonar-lab-project:src/app.js",
+            "project": "sonar-lab-project",
+            "line": 4,
+            "hash": "2c245f0640b366634ae78de0272c9c86",
+            "textRange": {
+                "startLine": 4,
+                "endLine": 8,
+                "startOffset": 0,
+                "endOffset": 1
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Remove this conditional structure or edit its code blocks so that they're not all the same.",
+            "effort": "15min",
+            "debt": "15min",
+            "author": "",
+            "tags": [],
+            "creationDate": "2026-12-02T08:57:17+0000",
+            "updateDate": "2026-12-02T08:57:17+0000",
+            "type": "BUG",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "CLEAR",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "fcc55bd8-1797-4817-865a-fdf30937d338",
+            "rule": "javascript:S1523",
+            "severity": "CRITICAL",
+            "component": "sonar-lab-project:src/app.js",
+            "project": "sonar-lab-project",
+            "line": 11,
+            "hash": "83c0d8353b89c664a0236ccc27d068e6",
+            "textRange": {
+                "startLine": 11,
+                "endLine": 11,
+                "startOffset": 7,
+                "endOffset": 11
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Make sure that this dynamic injection or execution of code is safe.",
+            "effort": "30min",
+            "debt": "30min",
+            "author": "",
+            "tags": [
+                "cwe",
+                "former-hotspot"
+            ],
+            "creationDate": "2026-12-02T08:57:17+0000",
+            "updateDate": "2026-12-02T08:57:17+0000",
+            "type": "VULNERABILITY",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "TRUSTWORTHY",
+            "cleanCodeAttributeCategory": "RESPONSIBLE",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "HIGH"
+                },
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "LOW"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        }
+    ],
+    "components": [
+        {
+            "key": "sonar-lab-project",
+            "enabled": true,
+            "qualifier": "TRK",
+            "name": "sonar-lab-project",
+            "longName": "sonar-lab-project"
+        },
+        {
+            "key": "sonar-lab-project:src/app.js",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "app.js",
+            "longName": "src/app.js",
+            "path": "src/app.js"
+        }
+    ],
+    "facets": []
+}
